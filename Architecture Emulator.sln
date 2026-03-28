@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11620.152
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ARMv6 Emulator", "ARMv6 Emulator\ARMv6 Emulator.csproj", "{E58B4613-7534-458F-AC2C-3436705F9D9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ARMv6 Emulator.Tests", "ARMv6 Emulator.Tests\ARMv6 Emulator.Tests.csproj", "{2AE96848-8BCD-42AC-BB7B-77D4200D84C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Machine Emulator", "Machine Emulator\Machine Emulator.csproj", "{F74E8186-D2B4-41DC-8ADA-F6764A7BC700}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E58B4613-7534-458F-AC2C-3436705F9D9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E58B4613-7534-458F-AC2C-3436705F9D9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E58B4613-7534-458F-AC2C-3436705F9D9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E58B4613-7534-458F-AC2C-3436705F9D9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2AE96848-8BCD-42AC-BB7B-77D4200D84C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AE96848-8BCD-42AC-BB7B-77D4200D84C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AE96848-8BCD-42AC-BB7B-77D4200D84C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AE96848-8BCD-42AC-BB7B-77D4200D84C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F74E8186-D2B4-41DC-8ADA-F6764A7BC700}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F74E8186-D2B4-41DC-8ADA-F6764A7BC700}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F74E8186-D2B4-41DC-8ADA-F6764A7BC700}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F74E8186-D2B4-41DC-8ADA-F6764A7BC700}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {38EE324C-AD1D-40AA-A7AE-24892034261D}
+	EndGlobalSection
+EndGlobal
